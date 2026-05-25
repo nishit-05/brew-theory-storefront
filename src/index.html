@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shopping Cart Project</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/style.css" />
+
+</head>
+
+<body>
+
+    <section class="hero-section">
+
+        <div class="overlay"></div>
+
+        <nav>
+
+            <h2 class="logo">Brew Theory</h2>
+
+            <div class="nav-links">
+
+                <a href="#">Home</a>
+                <a href="#">Menu</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+        </nav>
+
+        <div class="hero-content">
+
+            <p class="welcome-text">
+                WELCOME
+            </p>
+
+            <h1>
+                Start your day <br />
+                with coffee
+            </h1>
+
+            <p class="hero-description">
+                Roasted with love and crafted for true coffee lovers.
+            </p>
+
+            <button class="hero-button">
+                Order Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="products-section">
+
+        <div class="section-title">
+
+            <h2>Featured Coffee</h2>
+
+        </div>
+
+        <div id="products-container" class="products-container">
+
+        </div>
+
+    </section>
+
+    <section class="cart-checkout-wrapper">
+
+        <section class="cart-section">
+
+            <h2>Your Cart</h2>
+
+            <div id="cart-container" class="cart-container">
+
+            </div>
+
+        </section>
+
+        <section class="checkout-section">
+
+            <h2>Checkout</h2>
+
+            <p class="total-text">
+                Cart Total:
+                $
+                <span id="cart-total">0</span>
+            </p>
+
+            <label for="cash-input">
+                Enter Cash Received
+            </label>
+
+            <div class="payment-box">
+
+                <input
+                    type="number"
+                    id="cash-input"
+                    placeholder="Enter amount"
+                />
+
+                <button id="submit-payment">
+                    PAY
+                </button>
+
+            </div>
+
+            <div
+                id="receipt-container"
+                class="receipt-container"
+            >
+
+            </div>
+
+        </section>
+
+    </section>
+
+    <script src="./assets/script.js"></script>
+
+    <script src="./assets/front.js"></script>
+
+</body>
+</html>

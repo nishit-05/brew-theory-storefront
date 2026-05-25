@@ -1,0 +1,12 @@
+{
+    "name": "shopping-cart-project",
+    "version":"1.0.0",
+    "scripts": {
+        "test": "jest",
+        "start": "live-server src"
+    },
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "live-server": "^1.2.2"
+    }
+}
