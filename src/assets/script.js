@@ -52,15 +52,25 @@ const products = [
 
 ];
 
+// Returns product object using productId
+function getProductById(productId) {
+
+    return products.find(function(product) {
+
+        return product.productId === productId;
+
+    });
+
+}
+
 const cart = [];
 
 let totalPaid = 0;
 
+// Adds product to cart or increases quantity if already added
 function addProductToCart(productId) {
 
-    const product = products.find(
-        product => product.productId === productId
-    );
+    const product = getProductById(productId);
 
     const productInCart = cart.find(
         product => product.productId === productId
@@ -81,6 +91,7 @@ function addProductToCart(productId) {
 
 }
 
+// Increases product quantity in cart
 function increaseQuantity(productId) {
 
     const product = cart.find(
@@ -95,6 +106,7 @@ function increaseQuantity(productId) {
 
 }
 
+// Decreases product quantity or removes product if quantity reaches zero
 function decreaseQuantity(productId) {
 
     const product = cart.find(
@@ -115,6 +127,7 @@ function decreaseQuantity(productId) {
 
 }
 
+// Removes product completely from cart
 function removeProductFromCart(productId) {
 
     const index = cart.findIndex(
@@ -129,6 +142,7 @@ function removeProductFromCart(productId) {
 
 }
 
+// Calculates total cost of all cart products
 function cartTotal() {
 
     let total = 0;
@@ -143,11 +157,22 @@ function cartTotal() {
 
 }
 
+// Handles customer payment and returns remaining balance
 function pay(amount) {
 
     totalPaid += amount;
 
-    return totalPaid - cartTotal();
+    const remainingBalance = totalPaid - cartTotal();
+
+    if (remainingBalance >= 0) {
+
+        totalPaid = 0;
+
+        cart.length = 0;
+
+    }
+
+    return remainingBalance;
 
 }
 
