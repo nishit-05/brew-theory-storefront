@@ -2,6 +2,12 @@
 
 ## Premium Coffee-Themed Shopping Cart Web Application
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+
 ---
 
 # Introduction
@@ -402,10 +408,15 @@ while remaining framework-independent.
 
 ---
 
+# License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+---
+
 # Author
 
-## Nishit Dongre
+**Nishit Dongre**  
+B.Tech in Electrical and Computer Engineering
 
-### LinkedIn
-
-https://www.linkedin.com/in/nishitdongre/
+[LinkedIn](https://www.linkedin.com/in/nishitdongre/) • [Email](mailto:nishitdongre@gmail.com)
